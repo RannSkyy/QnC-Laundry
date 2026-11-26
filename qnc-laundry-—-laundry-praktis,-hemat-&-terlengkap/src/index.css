@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-brand: #12C200;
+  --color-brand-dark: #0FA800;
+  --color-brand-soft: #E9FBE7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.hero-diagonal-clip {
+  clip-path: polygon(16% 0, 100% 0, 100% 100%, 34% 100%);
+}
+
+.hero-stripe-clip {
+  clip-path: polygon(14.8% 0, 17.6% 0, 35.6% 100%, 32.8% 100%);
+}
+
+@media (max-width: 1023px) {
+  .hero-diagonal-clip {
+    clip-path: none;
+  }
+  .hero-stripe-clip {
+    clip-path: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

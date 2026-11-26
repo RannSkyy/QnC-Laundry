@@ -1,0 +1,8 @@
+{
+  "name": "QnC Laundry — Laundry Praktis, Hemat & Terlengkap",
+  "description": "Layanan laundry kiloan, cuci kering, sepatu & tas, serta setrika dengan gratis antar jemput, sistem 1 nota 1 mesin, dan perekaman pakaian anti tertukar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
